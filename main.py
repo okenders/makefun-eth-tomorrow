@@ -1,0 +1,1 @@
+print("Short ETH tomorrow to $1,341.18: the Dec 8 high of $1,467.20 was rejected again on Dec 9 inside a 13.6% weekly downtrend, dragging price back toward the $1,327.04 Dec 6 low. A close above $1,467.20 invalidates this call.")
